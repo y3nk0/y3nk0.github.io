@@ -22,6 +22,7 @@ Lecture slides
 5. [Vector spaces](/teaching/5_vector_spaces.pdf)
 6. [Quantities and forms](/teaching/6_quantities_forms.pdf)
 7. [Matrix decompositions](/teaching/7_svd.pdf)
+8. [Least squares and numerics](/teaching/8_least_squares_numerics.pdf)
 
 Exercises
 ======
