@@ -17,7 +17,7 @@ Topics
 Companies
 ======
 * [BLUAI](http://bluai.github.io/) (founder): a Greek AI company which assists in accelerating AI adoption and incorporating novel NLP technologies.
-* [primehost.ai](https://primehost.ai/) (co-founder): a startup which aims to build an AI superhost for short-term rentals.
+* [Primehost](https://primehost.ai/) (co-founder): a startup that used state-of-the-art NLP to automate guest communication for short-term rentals. Successful exit in 2026 ([acquired by Hosthub](https://www.hosthub.com/blog/hosthub-acquires-primehost/)).
 
 Academic service
 ======

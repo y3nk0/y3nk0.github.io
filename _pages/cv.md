@@ -23,7 +23,7 @@ Positions
 ======
 * Assistant Professor of Natural Language Processing with Artificial Intelligence, Department of Computer Science and Engineering, University of Ioannina, Greece
 * Founder, [BLUAI](http://bluai.github.io/), a Greek AI company accelerating AI adoption and incorporating novel NLP technologies
-* Co-founder, [primehost.ai](https://primehost.ai/), a startup building an AI superhost for short-term rentals
+* Co-founder, [Primehost](https://primehost.ai/), an AI startup for short-term rentals, 2023-2026 (successful exit: [acquired by Hosthub](https://www.hosthub.com/blog/hosthub-acquires-primehost/))
 * Postdoctoral researcher, DaSciM, LIX, École Polytechnique, March-May 2019 ("Jeune Postdoc" scholarship)
 * Ph.D. researcher, DaSciM, LIX, École Polytechnique, 2015-2019
 

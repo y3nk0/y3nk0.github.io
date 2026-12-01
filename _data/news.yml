@@ -2,6 +2,10 @@
 # Each item needs: date (YYYY-MM-DD), title, text (HTML allowed).
 # To hide an item without deleting it, add `hidden: true`.
 
+- date: 2026-11-30
+  title: "Successful exit: Primehost acquired by Hosthub"
+  text: "<a href=\"https://primehost.ai/\">Primehost</a>, the startup I co-founded in 2023 to automate guest communication for short-term rentals using state-of-the-art NLP, has been acquired by <a href=\"https://www.hosthub.com/\">Hosthub</a>! You can read the announcement <a href=\"https://www.hosthub.com/blog/hosthub-acquires-primehost/\">here</a>."
+
 - date: 2026-11-19
   title: "New preprint on weight-space programming"
   text: "Our new preprint <a href=\"/publication/2026-11-19-weight-space-programming-writes-in-context-learning\">\"Weight-Space Programming Writes In-Context Learning and Matches Fine-Tuning in Language Models\"</a>, joint work with Aristidis Likas, is now on arXiv. You can check out the paper <a href=\"https://arxiv.org/abs/2611.26841\">here</a> and the code <a href=\"https://github.com/y3nk0/weight-space-programming-study\">here</a>."
