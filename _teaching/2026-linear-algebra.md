@@ -23,6 +23,7 @@ Lecture slides
 6. [Quantities and forms](/teaching/6_quantities_forms.pdf)
 7. [Matrix decompositions](/teaching/7_svd.pdf)
 8. [Least squares and numerics](/teaching/8_least_squares_numerics.pdf)
+9. [Graphs and Markov chains](/teaching/9_graphs_markov.pdf)
 
 Exercises
 ======
