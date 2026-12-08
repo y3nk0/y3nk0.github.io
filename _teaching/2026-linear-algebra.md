@@ -26,6 +26,8 @@ Lecture slides
 
 Exercises
 ======
+* [Exercise set 1](/teaching/LA_2026_2027_Set_1.pdf) (lectures 1–6), due Monday 28 December 2026.
+
 A LaTeX template is provided for those who want to use LaTeX.
 
 * [LaTeX template](/teaching/latex_example.tex)
